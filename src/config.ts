@@ -21,8 +21,8 @@ import { LinkPreset } from "./types/config";
 const SITE_LANG = "en"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 
 export const siteConfig: SiteConfig = {
-	title: "Mizuki",
-	subtitle: "One demo website",
+	title: "THIS IS MY SITE NOW HAHAHAHA",
+	subtitle: "Totally not a demo",
 
 	lang: SITE_LANG,
 
@@ -86,10 +86,10 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "Beautiful Mizuki!", // 主页横幅主标题
+			title: "Github makes life easy", // 主页横幅主标题
 
 			subtitle: [
-				"A Showcase Demo Site",
+				"I don't know what to put here",
 				"Carousel Highlight: Innovation",
 				"Carousel Focus: User Experience",
 				"Carousel Spot: Core Advantages",
